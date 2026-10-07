@@ -1,0 +1,7 @@
+||chatgpt.com/backend-api/f/conversation/prepare
+||chatgpt.com/backend-api/sentinel/ping
+||chatgpt.com/ces/statsc/flush
+||chatgpt.com/backend-api/settings/is_adult
+||chatgpt.com/backend-api/conversation/experimental/generate_autocompletions
+||chatgpt.com/backend-api/aip/connectors/links/list_accessible
+||chatgpt.com/backend-api/sentinel/heartbeat
